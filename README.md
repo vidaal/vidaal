@@ -1,26 +1,28 @@
 <div align="center">
 
-<img src="./assets/warsaldo-hero.svg" alt="War Saldo — Era Perang Kode dan Perang Saldo" width="100%" />
+<img src="./assets/buvida-hero.svg" alt="Bu Vida — Ibu Kehidupan · Startup Mesin Keuangan Masa Depan" width="100%" />
 
 <br />
 <br />
-
-<a href="https://github.com/warsaldo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=EAB308&center=true&vCenter=true&width=860&lines=Dulu+imperium+direbut+dengan+pedang%3B+hari+ini+dengan+kode+dan+saldo.;Membangun+War+Saldo%3A+Startup+Mesin+Keuangan+Masa+Depan.;Tebas+Simpul+Gordia+emosi+pasar+dengan+disiplin+algoritma.;MetaTrader+5+(MQL5)+%2B+AI+(ONNX)+%2B+Risk+Phalanx.;Kode+adalah+Phalanx.+Saldo+adalah+Imperium." alt="War Saldo Manifesto Ticker" />
-</a>
 
 <p align="center">
-  <a href="https://warsaldo.github.io">
-    <img src="https://img.shields.io/badge/Web-warsaldo.github.io-0B1120?style=for-the-badge&logo=githubpages&logoColor=FCD34D" alt="Web War Saldo" />
+  <a href="https://buvida.github.io">
+    <img src="https://img.shields.io/badge/Web-buvida.github.io-0E0E11?style=for-the-badge&logo=githubpages&logoColor=D4AF37" alt="Website Bu Vida" />
+  </a>
+  <a href="https://surga.gitlab.io">
+    <img src="https://img.shields.io/badge/Portal-surga.gitlab.io-0E0E11?style=for-the-badge&logo=gitlab&logoColor=D4AF37" alt="Portal Surga GitLab" />
+  </a>
+  <a href="https://x.com/javavida">
+    <img src="https://img.shields.io/badge/X-@javavida-0E0E11?style=for-the-badge&logo=x&logoColor=E4E4E7" alt="X @javavida" />
+  </a>
+  <a href="https://t.me/warsubi">
+    <img src="https://img.shields.io/badge/Telegram-@warsubi-0E0E11?style=for-the-badge&logo=telegram&logoColor=E4E4E7" alt="Telegram @warsubi" />
   </a>
   <a href="mailto:warsaldo@proton.me">
-    <img src="https://img.shields.io/badge/Email-warsaldo%40proton.me-0B1120?style=for-the-badge&logo=protonmail&logoColor=F59E0B" alt="Email War Saldo" />
+    <img src="https://img.shields.io/badge/Email-warsaldo%40proton.me-0E0E11?style=for-the-badge&logo=protonmail&logoColor=D4AF37" alt="Email Bu Vida" />
   </a>
-  <a href="https://t.me/warsaldo">
-    <img src="https://img.shields.io/badge/Telegram-@warsaldo-0B1120?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram War Saldo" />
-  </a>
-  <a href="https://github.com/warsaldo">
-    <img src="https://img.shields.io/badge/GitHub-@warsaldo-0B1120?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="GitHub War Saldo" />
+  <a href="https://github.com/buvida">
+    <img src="https://img.shields.io/badge/GitHub-@buvida-0E0E11?style=for-the-badge&logo=github&logoColor=E4E4E7" alt="GitHub @buvida" />
   </a>
 </p>
 
@@ -28,174 +30,160 @@
 
 ---
 
-## ⚔️ Manifesto: Era Perang Kode & Perang Saldo
+## Filosofi · Ibu Kehidupan
 
-Lebih dari dua milenium lalu, **Alexander the Great** membuktikan satu hukum abadi sejarah: dunia tidak selalu dimenangkan oleh pasukan terbesar, melainkan oleh **arsitektur strategi yang paling jernih, formasi yang paling disiplin, dan keberanian menembus batas peta yang belum tergambar**.
+**Bu Vida** bermakna **Ibu Kehidupan** (*Bu* — Ibu; *Vida* — Kehidupan).
 
-Hari ini, medan tempur telah bermetamorfosis. Kekuatan baru tidak lagi dibangun di atas benteng batu atau tombak baja. **Zaman sekarang adalah zaman Perang Kode dan Perang Saldo.**
+Organisasi ini dibangun atas satu prinsip mendasar: **persiapan perang adalah agar tetap damai atau mencari kemenangan.** Di dunia finansial yang bergerak 24/7 penuh volatilitas dan ketidakpastian, kedamaian tidak lahir dari kepasrahan—melainkan dari kesiapan sistem, ketajaman logika, dan ketahanan modal yang kokoh.
 
-- **Perang Kode** adalah pertempuran rekayasa: siapa yang menulis algoritma paling presisi, membangun model kecerdasan paling adaptif, dan menjalankan otomasi berkecepatan milidetik 24/7 tanpa lelah ketika emosi manusia tumbang.
-- **Perang Saldo** adalah pertempuran ketahanan modal, likuiditas, dan arus kas: siapa yang sanggup menjaga ekuitas di tengah badai volatilitas global, mengendalikan risiko secara matematis, dan mengubah probabilitas menjadi **mesin keuangan masa depan**.
+Maksud dan tujuan **Bu Vida** adalah hadir layaknya seorang ibu: **melahirkan** mesin keuangan yang produktif, **menjaga** ketahanan nilai di tengah badai pasar, serta **menumbuhkan** kehidupan agar senantiasa berlangsung **damai, sejahtera, dan bahagia**.
 
-> *"Tidak ada yang mustahil bagi mereka yang berani mencoba — dan di abad digital, keberanian itu dikompilasi menjadi baris kode dan diuji oleh kurva ekuitas."*
+> *"Kita mempersiapkan ketangguhan bukan untuk mencari kekacauan, melainkan untuk melindungi ketenangan hidup dan memastikan kesejahteraan terus bertumbuh lintas waktu."*
 
-| Dimensi Strategi | 🏛️ Era Klasik *(Alexander the Great)* | ⚡ Era Modern *(War Saldo)* |
+| Dimensi Peran | Makna dalam *Ibu Kehidupan* | Wujud Nyata di Bu Vida |
 | :--- | :--- | :--- |
-| **Medan Tempur** | Peta Mediterania hingga Sungai Indus | Pasar Finansial Global 24/7 (`XAUUSD`, Forex, Bitcoin) |
-| **Senjata Utama** | Tombak *Sarissa* & Kavaleri *Companion* | Baris Kode (`MQL5`, `Python`, `Go`) & Model AI (`ONNX`) |
-| **Formasi Pertahanan** | Tembok Perisai *Phalanx* Makedonia | *Risk Phalanx* (*Hard Equity Stop*, *Drawdown Guard*, *Dynamic Lot*) |
-| **Keputusan Kritis** | Menebas *Simpul Gordia* dengan ketegasan | Memutus emosi & bias manusia lewat algoritma deterministik |
-| **Otak Strategi** | Logika, sains, dan pemetaan ala Aristoteles | Riset kuantitatif, *regime classification*, & *99.9% real-tick backtest* |
-| **Tujuan Kampanye** | Menyatukan peradaban melampaui batas peta | Kedaulatan modal & **Startup Mesin Keuangan Masa Depan** |
+| **Melahirkan** | Menghadirkan sumber kehidupan baru yang mandiri dan berkelanjutan | Rekayasa *algorithmic trading* (`MQL5`), AI (`ONNX`), riset kuantitatif, & otomasi sistem 24/7 |
+| **Menjaga** | Melindungi keluarga dan masa depan melalui kesiapan menghadapi gejolak | Strategi ketahanan saldo, manajemen risiko berlapis, *drawdown guard*, & disiplin tanpa emosi |
+| **Menumbuhkan** | Mengalirkan hasil karya menjadi kesejahteraan dan kebahagiaan nyata | Kedaulatan aset digital (Bitcoin), investasi sektor riil (*hospitality*), & ketahanan finansial keluarga |
 
 ---
 
-## 🏛️ Doktrin Kampanye: 4 Pilar Alexander di War Saldo
+## Arsitektur · Tiga Pilar Bu Vida
 
 <div align="center">
-  <img src="./assets/warsaldo-doctrine.svg" alt="4 Pilar Doktrin Kampanye War Saldo" width="100%" />
+  <img src="./assets/buvida-pillars.svg" alt="Tiga Pilar Bu Vida: Melahirkan, Menjaga, Menumbuhkan" width="100%" />
 </div>
 
 <br />
 
-1. **🧠 Pilar I — Ajaran Aristoteles *(Riset Kuantitatif & Inteligensi AI)***  
-   Di balik pedang Alexander berdiri ketajaman logika Aristoteles. Di **War Saldo**, tidak ada posisi yang lahir dari firasat. Setiap eksekusi ditopang data historis *real-tick*, deteksi rezim pasar (*Trending, Sideways, Expansion, Compression*), serta integrasi model AI (**ONNX**) langsung di dalam terminal eksekusi.
+1. **Pilar I — Melahirkan *(Mesin Keuangan & Inovasi)***  
+   Membangun arsitektur teknologi finansial yang bekerja objektif dan berkelanjutan—mulai dari mesin eksekusi MetaTrader 5 (`MQL5`), model analisis berbasis *Grafik Tabranij*, integrasi kecerdasan buatan (`ONNX`), hingga bot otomasi pemantau pasar secara *real-time*.
 
-2. **⚔️ Pilar II — Simpul Gordia *(Tebas Bias & Emosi Pasar)***  
-   Saat orang lain habis waktu mengurai simpul kusut yang melumpuhkan, Alexander menebasnya sekali tebas. *Simpul Gordia* paling mematikan di pasar finansial adalah psikologi manusia: serakah saat hijau, panik saat merah. Kode deterministik memutus simpul itu tanpa negosiasi.
+2. **Pilar II — Menjaga *(Kesiapan & Pertahanan Saldo)***  
+   Menempatkan perlindungan modal di atas sekadar mengejar imbal hasil. Melalui pemahaman filosofi *Perang Saldo*, buku pegangan disiplin, kalkulasi risiko terukur, serta pusat kendali eksekusi yang rapi, setiap keputusan diarahkan untuk menjaga kesinambungan modal agar kehidupan tetap tenang.
 
-3. **🛡️ Pilar III — Formasi Phalanx *(Pertahanan Saldo Berlapis)***  
-   Alexander menaklukkan imperium bukan karena nekat tanpa perisai, melainkan karena *Phalanx* Makedonia adalah tembok pertahanan paling rapat di zamannya. Di medan **Perang Saldo**, menjaga modal selalu datang sebelum mengejar profit: *Dynamic Position Sizing*, *Daily Drawdown Guard*, *Hard Equity Stop*, dan kontrol eksposur otomatis.
-
-4. **👑 Pilar IV — Logistik Imperium *(Infrastruktur Mesin Keuangan 24/7)***  
-   Pasukan terkuat runtuh tanpa jalur logistik; algoritma tertajam lumpuh tanpa infrastruktur. **War Saldo** menyatukan *Execution Core* (MQL5), *Research Foundry* (Python), *Cloud Telemetry* (Cloudflare & PostgreSQL), dan *Command Bridge* (Telegram & Webhook) agar mesin bekerja otonom melintasi sesi Asia, London, hingga New York.
+3. **Pilar III — Menumbuhkan *(Kesejahteraan & Kehidupan Nyata)***  
+   Teknologi keuangan mencapai maknanya ketika menopang kehidupan manusia sehari-hari. Hasil dari mesin algoritmik diarahkan menuju kedaulatan aset digital jangka panjang (**Bitcoin**), sinergi arus kas sektor riil (**perhotelan & properti**), serta perencanaan keuangan keluarga (**Dompet Keluarga**).
 
 <details>
-<summary><b>📜 Catatan Lapangan: Mengapa Perang Kode Menentukan Perang Saldo?</b></summary>
+<summary><b>Catatan Prinsip · Mengapa Kesiapan Menjadi Fondasi Kedamaian?</b></summary>
 <br />
 
-Pasar keuangan modern bukan lagi arena adu intuisi antar-manusia—ia adalah arena adu kecepatan, disiplin statistik, dan daya tahan modal antar-sistem.
-
-- **Kode tanpa proteksi saldo** hanyalah serangan tanpa formasi *Phalanx*: spektakuler sesaat, hancur saat volatilitas ekstrem.
-- **Saldo tanpa kecerdasan kode** hanyalah benteng pasif yang perlahan tergerus inflasi, *slippage*, dan keputusan emosional.
-- **War Saldo** dibangun di titik temu keduanya: menyatukan kedalaman berpikir yang tenang (*deep thinking*) dengan ketegasan eksekusi (*clear execution*) untuk mencetak arus kas terukur lintas zaman.
+- **Ketangguhan tanpa tujuan** hanya menghasilkan perlombaan angka tanpa arah.
+- **Harapan damai tanpa kesiapan** mudah runtuh ketika pasar dan ekonomi berubah drastis.
+- **Bu Vida** menyatukan keduanya: ketegasan teknologi dan disiplin risiko di bagian dalam, agar di permukaan kehidupan dapat berjalan **damai, sejahtera, dan bahagia**.
 
 </details>
 
 ---
 
-## ⚙️ Arsenal Teknis & Medan Operasi
+## Ekosistem · Peta Repositori `@buvida`
+
+Seluruh karya dan inisiatif di bawah ekosistem **Bu Vida** terhubung sebagai satu kesatuan dari gerbang informasi, ruang mesin, perisai strategi, hingga kesejahteraan nyata:
+
+### Gerbang Utama & Publikasi
+
+| Repositori / Portal | Peran dalam Ekosistem |
+| :--- | :--- |
+| [**`buvida.github.io`**](https://github.com/buvida/buvida.github.io) · [Kunjungi Web](https://buvida.github.io) | Gerbang web utama Bu Vida, dokumentasi arsitektur, & pustaka materi pembelajaran. |
+| [**`surga.gitlab.io`**](https://surga.gitlab.io) | Portal arsip, catatan pemikiran, & situs pendamping ekosistem. |
+
+### Pilar I · Melahirkan *(Mesin Keuangan, Riset & Otomasi)*
+
+| Repositori | Fokus & Lingkup Karya | Teknologi |
+| :--- | :--- | :---: |
+| [**`menuang`**](https://github.com/buvida/menuang) | Sistem *Algorithmic Trading* MetaTrader 5 & arsitektur bot integrasi multi-platform. | `MQL5` |
+| [**`tabranij`**](https://github.com/buvida/tabranij) | **GT 3D** — eksplorasi sistem *trading* kecerdasan super berbasis *Grafik Tabranij*. | `MQL5` |
+| [**`CINDOLAB`**](https://github.com/buvida/CINDOLAB) | Laboratorium riset strategi kuantitatif, analisis struktur pasar, & eksperimen algoritma. | `Research` |
+| [**`grafiktabranij`**](https://github.com/buvida/grafiktabranij) | Eksperimen aset digital & pengembangan ekosistem *Grafik Tabranij* (*Token di Jetton*). | `MQL5` |
+| [**`tanyahargabot`**](https://github.com/buvida/tanyahargabot) | Bot pemantau harga aktual dan faktual `XAUUSD` secara *real-time*. | `MQL5` |
+| [**`blubcabot`**](https://github.com/buvida/blubcabot) | Eksperimen otomasi transaksi finansial berbasis Python. | `Python` |
+
+### Pilar II · Menjaga *(Kesiapan, Filosofi & Pusat Kendali)*
+
+| Repositori | Fokus & Lingkup Karya | Teknologi |
+| :--- | :--- | :---: |
+| [**`arema`**](https://github.com/buvida/arema) | Edukasi filosofi dan strategi *trading* dengan pendekatan analogi **Perang Saldo**. | `HTML` |
+| [**`bk`**](https://github.com/buvida/bk) | Buku pegangan grup investasi dan *trading* menggunakan metode *Grafik Tabranij (GT)*. | `HTML` |
+| [**`surgatrader`**](https://github.com/buvida/surgatrader) | *Command Center* Android untuk kendali *trading* emas (`XAUUSD`), integrasi MT5, & asisten suara AI. | `Kotlin` |
+
+### Pilar III · Menumbuhkan *(Kedaulatan Aset, Sektor Riil & Keluarga)*
+
+| Repositori | Fokus & Lingkup Karya | Teknologi |
+| :--- | :--- | :---: |
+| [**`beloved`**](https://github.com/buvida/beloved) | Portofolio *trading* personal, analisis Bitcoin, & etalase aset digital. | `HTML` |
+| [**`gitblob`**](https://github.com/buvida/gitblob) | Dokumentasi **Peluang Bisnis Bitcoin (PBB)** & kajian ekosistem aset kripto. | `HTML` |
+| [**`hotel`**](https://github.com/buvida/hotel) | *Hospitality Blueprint* & simulator kelayakan investasi sektor riil (*CAPEX, RevPAR, GOP, BEP*). | `JavaScript` |
+| [**`dompetkeluarga`**](https://github.com/buvida/dompetkeluarga) | Aplikasi Android *Dompet Keluarga & Roadmap Finansial* untuk ketahanan ekonomi keluarga. | `Kotlin` |
+
+---
+
+## Fondasi Teknis
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>⚔️ Algorithmic Execution (MQL5 / MT5)</h3>
+      <h4>Mesin Eksekusi &amp; Kuantitatif</h4>
       <ul>
-        <li><b>Expert Advisor (EA) Kustom:</b> Mesin eksekusi presisi untuk <code>XAUUSD</code> &amp; <i>major pairs</i>.</li>
-        <li><b>Market Structure Engine:</b> Implementasi algoritmik <i>ICT / SMC / CRT</i> &amp; <i>Grafik Tabranij (GT)</i>.</li>
-        <li><b>Low-Latency Core:</b> Eksekusi order instan, manajemen posisi, &amp; replikasi multi-akun.</li>
+        <li><b>MQL5 / MetaTrader 5:</b> Expert Advisor kustom, struktur harga institusional, &amp; sistem <i>Grafik Tabranij</i>.</li>
+        <li><b>Python &amp; AI (ONNX):</b> Riset kuantitatif, klasifikasi rezim volatilitas, &amp; uji data historis <i>real-tick</i>.</li>
       </ul>
     </td>
     <td valign="top" width="50%">
-      <h3>🧠 Quantitative Intelligence &amp; AI</h3>
+      <h4>Infrastruktur, Mobile &amp; Aset</h4>
       <ul>
-        <li><b>ONNX Native Integration:</b> Inferensi model <i>machine learning</i> langsung di MetaTrader 5.</li>
-        <li><b>Regime &amp; Volatility Filter:</b> Klasifikasi otomatis fase tren, konsolidasi, &amp; ekspansi.</li>
-        <li><b>Validasi Kuantitatif:</b> Optimasi berbasis <i>99.9% real-tick data</i> &amp; simulasi <i>spread/slippage</i>.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>🛡️ Risk Phalanx (Vault &amp; Equity Guard)</h3>
-      <ul>
-        <li><b>Multi-Layer Protection:</b> <i>Daily Drawdown Guard</i> &amp; <i>Hard Equity Stop</i> absolut.</li>
-        <li><b>Dynamic Position Sizing:</b> Kalkulasi lot otomatis menyesuaikan volatilitas &amp; ketahanan saldo.</li>
-        <li><b>Exposure Containment:</b> Distribusi risiko terukur antar-unit dan lintas broker.</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🛰️ FinTech Infrastructure &amp; Command</h3>
-      <ul>
-        <li><b>Otomasi &amp; Bridge:</b> <i>Webhook Bridge</i> (TradingView → MT5) &amp; bot komando Telegram <i>real-time</i>.</li>
-        <li><b>Cloud &amp; Telemetry:</b> Dashboard performa, server lisensi EA, Cloudflare Edge &amp; PostgreSQL.</li>
-        <li><b>Aset Digital &amp; Sektor Riil:</b> Riset Bitcoin, portofolio digital, &amp; simulator kelayakan investasi.</li>
+        <li><b>Kotlin &amp; Web Stack:</b> Aplikasi Android (<i>Jetpack Compose</i>), portal dokumentasi, &amp; simulator investasi.</li>
+        <li><b>Otomasi &amp; Cloud:</b> Bot komando Telegram, <i>webhook bridge</i>, Cloudflare, PostgreSQL, &amp; ekosistem Bitcoin.</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,go,js,nodejs,postgres,cloudflare,docker,kotlin,git&theme=dark" alt="Tech Stack War Saldo" />
-  </a>
-  <br />
-  <sub><code>MQL5 / C++</code> • <code>Python / AI</code> • <code>Go</code> • <code>JavaScript</code> • <code>Node.js</code> • <code>PostgreSQL</code> • <code>Cloudflare</code> • <code>Docker</code> • <code>Kotlin</code> • <code>Git</code></sub>
+  <sub><code>MQL5 / C++</code> · <code>Python</code> · <code>ONNX</code> · <code>Kotlin</code> · <code>JavaScript</code> · <code>Go</code> · <code>PostgreSQL</code> · <code>Cloudflare</code> · <code>Bitcoin</code> · <code>Git</code></sub>
 </div>
 
 ---
 
-## 📦 Kampanye Aktif & Gudang Mesin
+## Peta Jalan · Menuju Mesin Keuangan Masa Depan
 
-| Sektor Operasi | Proyek / Repositori | Fokus & Peran Strategis | Status |
+| Tahap | Fokus Utama | Sasaran Strategis | Status |
 | :--- | :--- | :--- | :---: |
-| **⚔️&nbsp;Core&nbsp;Engine** | [`warsaldo`](https://github.com/warsaldo/warsaldo) (`eagt.mq5`, `gtitc.mq5`, `ICT_SMC_CRT.mq5`) | Mesin tempur EA MetaTrader 5 berbasis struktur harga institusional (*ICT/SMC/CRT* & *GT*) dengan proteksi ekuitas berlapis. | 🟢&nbsp;Aktif |
-| **🏭&nbsp;Foundry** | [`warsaldo.github.io`](https://github.com/warsaldo/warsaldo.github.io) & [`menuang`](https://github.com/warsaldo/menuang) | *Gudang Mesin Uang Masa Depan* — arsitektur perakitan strategi algoritmik MQL5 & integrasi bot multi-platform. | 🟢&nbsp;Aktif |
-| **🔬&nbsp;Quant&nbsp;Lab** | [`bitcoin`](https://github.com/warsaldo/bitcoin) & [`tabranij`](https://github.com/warsaldo/tabranij) | Laboratorium riset kuantitatif, *Grafik Tabranij (GT 3D)*, detektor volatilitas, dan eksperimen algoritma pasar. | 🟡&nbsp;Riset |
-| **₿&nbsp;Aset&nbsp;Digital** | [`beloved`](https://github.com/warsaldo/beloved) & [`gitblob`](https://github.com/warsaldo/gitblob) | Analisis Bitcoin, dokumentasi Peluang Bisnis Bitcoin (PBB), dan portofolio ekosistem aset digital. | 🟢&nbsp;Aktif |
-| **🏨&nbsp;Sektor&nbsp;Riil** | [`hotel`](https://github.com/warsaldo/hotel) | *Hospitality Blueprint* & simulator kelayakan investasi riil (CAPEX, RevPAR, GOP, BEP) untuk sinergi arus kas. | 🔵&nbsp;Blueprint |
-| **📡&nbsp;Otomasi&nbsp;Bot** | [`tanyahargabot`](https://github.com/warsaldo/tanyahargabot) & [`blubcabot`](https://github.com/warsaldo/blubcabot) | Bot pemantau harga aktual `XAUUSD` *real-time* serta eksperimen otomasi transaksi finansial berbasis Python. | 🟡&nbsp;Eksperimen |
+| **I · Benih & Fondasi** | Identitas *Bu Vida*, arsitektur inti `MQL5`, & metodologi *Grafik Tabranij* | Standarisasi mesin eksekusi, dokumentasi rapi, & disiplin proteksi modal. | **Aktif** |
+| **II · Perisai & Validasi** | Inteligensi AI (`ONNX`), *regime filter*, & pusat kendali *mobile* | Ketahanan menghadapi berbagai rezim volatilitas pasar secara terukur. | **Berjalan** |
+| **III · Sinergi Ekosistem** | Integrasi mesin algoritmik, aset Bitcoin, sektor riil, & keuangan keluarga | Arus kas produktif yang mengalir stabil ke aset nyata dan ketahanan keluarga. | **Terencana** |
+| **IV · Kesejahteraan Mandiri** | Platform riset & startup mesin keuangan masa depan | Ekosistem finansial berkelanjutan yang menopang hidup damai, sejahtera, dan bahagia. | **Visi** |
 
 ---
 
-## 🧭 Peta Ekspansi: Dari Pella Menuju Imperium Saldo
-
-| Fase Kampanye | Tahap Strategis | Fokus & Target Eksekusi | Status |
-| :--- | :--- | :--- | :---: |
-| **Fase&nbsp;I&nbsp;—&nbsp;Pella** | **Fondasi & Disiplin Phalanx** | Identitas *War Saldo*, arsitektur inti MQL5, & protokol *Multi-Layer Risk Guard*. | 🟢&nbsp;**Aktif** |
-| **Fase&nbsp;II&nbsp;—&nbsp;Granicus** | **Inteligensi AI & Validasi** | Filter rezim pasar berbasis ONNX pada `XAUUSD`, klasifikasi volatilitas, & uji *real-tick*. | 🟡&nbsp;**Berjalan** |
-| **Fase&nbsp;III&nbsp;—&nbsp;Gaugamela** | **Logistik & Infrastruktur Cloud** | Sistem lisensi EA *cloud*, *Trade Replication Engine*, & *War Room Telemetry* 24/7. | 🔵&nbsp;**Terencana** |
-| **Fase&nbsp;IV&nbsp;—&nbsp;Ekspansi** | **Portfolio Multi-Mesin** | Diversifikasi armada (*Gold Scalper, Swing AI, Low-DD*) & sinergi kedaulatan aset Bitcoin. | 🟣&nbsp;**Masa&nbsp;Depan** |
-| **Fase&nbsp;V&nbsp;—&nbsp;Imperium** | **Mesin Keuangan Masa Depan** | Portal riset kuantitatif publik, platform FinTech SaaS, & ekosistem arus kas mandiri. | ⚪&nbsp;**Visi** |
-
----
-
-## 📊 Telemetri Medan Perang
+## Aktivitas GitHub
 
 <div align="center">
-
-<img height="172" src="https://github-readme-stats.vercel.app/api?username=warsaldo&show_icons=true&count_private=true&disable_animations=true&bg_color=090E1A&title_color=FCD34D&icon_color=38BDF8&ring_color=EAB308&text_color=E2E8F0&border_color=D4AF37&border_radius=12" alt="Statistik GitHub War Saldo" />
-&nbsp;
-<img height="172" src="https://github-readme-stats.vercel.app/api/top-langs/?username=warsaldo&layout=compact&disable_animations=true&bg_color=090E1A&title_color=FCD34D&text_color=E2E8F0&border_color=D4AF37&border_radius=12" alt="Bahasa Utama War Saldo" />
-
-<br />
-<br />
-
-<img src="https://streak-stats.demolab.com/?user=warsaldo&background=090E1A&border=D4AF37&border_radius=12&stroke=1E293B&ring=EAB308&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&disable_animations=true" alt="GitHub Streak War Saldo" />
-
+  <img src="https://streak-stats.demolab.com/?user=buvida&background=0A0A0B&border=242428&border_radius=12&stroke=1F1F23&ring=D4AF37&fire=E5C76B&currStreakNum=F5F5F4&sideNums=F5F5F4&currStreakLabel=D4AF37&sideLabels=A1A1AA&dates=71717A&disable_animations=true" alt="Aktivitas GitHub Bu Vida" />
 </div>
 
 ---
 
-## 🤝 Bentuk Aliansi Strategis
+## Terhubung & Kolaborasi
 
-Terbuka untuk kolaborasi, kemitraan riset, dan pembangunan infrastruktur pada bidang:
+Terbuka untuk diskusi, kolaborasi riset, dan pengembangan bersama di bidang:
 
-- **Algorithmic Trading & MQL5 Engineering** *(EA Kustom, ICT/SMC, Risk Engine)*
-- **Quantitative Research & AI Integration** *(Python, ONNX, Regime Classification)*
-- **Trading Automation & Telemetry** *(Telegram Command Bot, Webhook Bridge, Multi-Account)*
-- **FinTech SaaS & Mesin Keuangan Masa Depan** *(Cloudflare, PostgreSQL, Capital Systems)*
+- **Algorithmic Trading & Rekayasa MQL5** — *Expert Advisor, Grafik Tabranij, Risk Architecture*
+- **Riset Kuantitatif & Integrasi AI** — *Python, ONNX, Klasifikasi Rezim Pasar*
+- **Aplikasi Finansial & Otomasi** — *Kotlin / Android, Bot Telegram, Integrasi Cloud*
+- **Kedaulatan Aset & Investasi Sektor Riil** — *Bitcoin, Simulator Kelayakan, Ketahanan Keluarga*
 
 <p align="center">
-  📧 <b>Email:</b> <a href="mailto:warsaldo@proton.me">warsaldo@proton.me</a> &nbsp;•&nbsp;
-  📨 <b>Telegram:</b> <a href="https://t.me/warsaldo">@warsaldo</a> &nbsp;•&nbsp;
-  🌐 <b>Web:</b> <a href="https://warsaldo.github.io">warsaldo.github.io</a> &nbsp;•&nbsp;
-  💻 <b>GitHub:</b> <a href="https://github.com/warsaldo">@warsaldo</a>
+  <a href="https://buvida.github.io"><b>buvida.github.io</b></a> &nbsp;·&nbsp;
+  <a href="https://surga.gitlab.io"><b>surga.gitlab.io</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/javavida"><b>X @javavida</b></a> &nbsp;·&nbsp;
+  <a href="https://t.me/warsubi"><b>Telegram @warsubi</b></a> &nbsp;·&nbsp;
+  <a href="mailto:warsaldo@proton.me"><b>warsaldo@proton.me</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/buvida"><b>GitHub @buvida</b></a>
 </p>
 
 <br />
 
 <div align="center">
-  <img src="./assets/warsaldo-footer.svg" alt="War Saldo — Bangun logikamu seperti Aristoteles, jaga saldomu seperti Phalanx, eksekusi tanpa ragu seperti Alexander" width="100%" />
+  <img src="./assets/buvida-footer.svg" alt="Bu Vida — Bersiap dalam ketangguhan, berkarya dalam kedamaian, tumbuh dalam kesejahteraan." width="100%" />
 </div>
