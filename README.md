@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://vidaal.github.io">
-    <img src="https://img.shields.io/badge/Web-vidaal.github.io-0E0E11?style=for-the-badge&logo=githubpages&logoColor=D4AF37" alt="Website Vidaal" />
+    <img src="https://img.shields.io/badge/Web-vidaal.github.io-0E0E11?style=for-the-badge&logo=githubpages&logoColor=D4AF37" alt="Web Vidaal" />
   </a>
   <a href="https://surga.gitlab.io">
     <img src="https://img.shields.io/badge/Portal-surga.gitlab.io-0E0E11?style=for-the-badge&logo=gitlab&logoColor=D4AF37" alt="Portal Surga GitLab" />
@@ -30,148 +30,90 @@
 
 ---
 
-## Filosofi · Kehidupan yang Bernilai
+## Profil Utama · Kehidupan yang Bernilai
 
-**Vidaal** berdiri di atas satu filosofi utama: **Kehidupan yang Bernilai**.
+Selamat datang di profil GitHub resmi **Vidaal** — *Kehidupan yang Bernilai · Startup Mesin Keuangan Masa Depan*.
 
-Kami meyakini satu prinsip mendasar: **persiapan perang adalah agar tetap damai atau mencari kemenangan.** Di dunia finansial global yang bergerak 24/7 penuh volatilitas dan ketidakpastian, ketenangan tidak lahir dari kepasrahan—melainkan dari kesiapan sistem, ketajaman logika, dan ketahanan modal yang terukur.
+Seluruh ekosistem ini dibangun di atas satu prinsip yang jernih: **persiapan perang adalah agar tetap damai atau mencari kemenangan.** Pasar keuangan global bergerak 24/7 tanpa mengenal lelah; karena itu ketenangan hidup dan kesejahteraan jangka panjang menuntut sistem yang disiplin, terukur, dan tangguh menghadapi gejolak.
 
-Teknologi dan algoritma hanyalah sarana; tujuan sejati **Vidaal** adalah **melahirkan** mesin keuangan masa depan yang produktif, **menjaga** ketahanan nilai di tengah gejolak pasar, dan **menumbuhkan** manfaat nyata agar kehidupan terus berlangsung **damai, sejahtera, dan bahagia**.
+Ekosistem `@vidaal` menghimpun arsitektur mesin keuangan, riset kuantitatif, otomasi eksekusi, serta aplikasi web aktif yang dirancang untuk melahirkan, menjaga, dan menumbuhkan **kehidupan yang bernilai**—hidup yang **damai, sejahtera, dan bahagia**.
 
-> *"Kita mempersiapkan ketangguhan bukan untuk mencari kekacauan, melainkan untuk melindungi ketenangan dan membangun kehidupan yang sungguh bernilai lintas waktu."*
+> *"Kami membangun ruang riset tempat strategi diuji secara jujur, ruang perisai tempat algoritma menjaga modal tanpa emosi, dan ruang kesejahteraan tempat hasil karya mengalir demi kehidupan yang bernilai."*
 
-| Dimensi Peran | Makna dalam *Kehidupan yang Bernilai* | Wujud Nyata di Vidaal |
+---
+
+## Layanan & Aplikasi Web Aktif
+
+Halaman dan aplikasi web berikut dapat diakses langsung melalui domain `vidaal.github.io` dan portal pendamping:
+
+| Layanan / Aplikasi | Tautan Langsung | Keterangan |
 | :--- | :--- | :--- |
-| **Melahirkan** | Menciptakan sumber nilai baru yang mandiri, objektif, dan berkelanjutan | Rekayasa *algorithmic trading* (`MQL5`), AI (`ONNX`), riset kuantitatif, & otomasi sistem 24/7 |
-| **Menjaga** | Melindungi ketenangan dan keberlangsungan nilai melalui kesiapan menghadapi gejolak | Strategi ketahanan saldo, manajemen risiko berlapis, *drawdown guard*, & disiplin tanpa emosi |
-| **Menumbuhkan** | Mengalirkan hasil karya menjadi kesejahteraan dan kebahagiaan nyata | Kedaulatan aset digital (Bitcoin), investasi sektor riil (*hospitality*), & ketahanan finansial keluarga |
+| **Buku Pegangan GT** | [**`vidaal.github.io/bk/`**](https://vidaal.github.io/bk/) | Dokumentasi 15 bab metode *Grafik Tabranij (GT)*, panduan manajemen risiko, & *visualizer* interaktif. |
+| **Lab Kristal Harga (GT 3D)** | [**`vidaal.github.io/tabranij/`**](https://vidaal.github.io/tabranij/) | Aplikasi web visualisasi 3D *Crystal Canvas* untuk eksplorasi struktur harga *Grafik Tabranij*. |
+| **Kalender Jawa 2026–2027** | [**`vidaal.github.io/k/`**](https://vidaal.github.io/k/) | Kalender Jawa modern & lengkap (weton, pasaran, dan penanggalan Nusantara). |
+| **Kartu Nama Digital** | [**`vidaal.github.io/kartu/`**](https://vidaal.github.io/kartu/) | Identitas kontak digital interaktif beserta aset unduhan kartu nama & vCard. |
+| **Penawaran & Layanan Web** | [**`vidaal.github.io/penawaran/`**](https://vidaal.github.io/penawaran/) | Halaman informasi pengembangan web dan solusi digital. |
+| **Etalase Hospitality** | [**`vidaal.github.io/hotelindahjombang.html`**](https://vidaal.github.io/hotelindahjombang.html) | Contoh etalase web sektor riil & properti (*Hotel Indah Jombang*). |
+| **Portal Arsip Pendamping** | [**`surga.gitlab.io`**](https://surga.gitlab.io) | Situs arsip, catatan pemikiran, & jaringan publikasi pendamping ekosistem Vidaal. |
 
 ---
 
-## Arsitektur · Tiga Pilar Vidaal
+## Arsitektur Sistem · Tiga Lapisan
 
 <div align="center">
-  <img src="./assets/vidaal-pillars.svg" alt="Tiga Pilar Vidaal: Melahirkan, Menjaga, Menumbuhkan" width="100%" />
+  <img src="./assets/vidaal-architecture.svg" alt="Arsitektur Tiga Lapisan Vidaal: Ruang Kelahiran, Ruang Perisai, Ruang Kesejahteraan" width="100%" />
 </div>
 
 <br />
 
-1. **Pilar I — Melahirkan *(Menciptakan Nilai & Mesin Keuangan)***  
-   Membangun arsitektur teknologi finansial yang bekerja objektif dan berkelanjutan—mulai dari mesin eksekusi MetaTrader 5 (`MQL5`), model analisis berbasis *Grafik Tabranij*, integrasi kecerdasan buatan (`ONNX`), hingga bot otomasi pemantau pasar secara *real-time*.
+Untuk menjaga ketenangan sekaligus ketajaman sistem, **Vidaal** memisahkan proses riset, eksekusi modal, dan pengelolaan hasil ke dalam tiga lapisan yang saling menopang:
 
-2. **Pilar II — Menjaga *(Melindungi Nilai & Pertahanan Saldo)***  
-   Menempatkan perlindungan modal di atas sekadar mengejar imbal hasil. Melalui pemahaman filosofi *Perang Saldo*, buku pegangan disiplin, kalkulasi risiko terukur, serta pusat kendali eksekusi yang rapi, setiap keputusan diarahkan untuk menjaga kesinambungan nilai agar kehidupan tetap tenang.
+### 1. Ruang Kelahiran *(Foundry & Riset Kuantitatif)*
+Lapisan perakitan pengetahuan, pengujian hipotesis, dan penyimpanan aset intelektual:
+- **Cetak Biru Strategi Modular:** Pengembangan struktur harga institusional, detektor volatilitas, dan metode *Grafik Tabranij (GT)*.
+- **Validasi Historis & AI:** Pengujian berbasis data historis *real-tick*, klasifikasi rezim pasar, serta integrasi model kecerdasan buatan (`ONNX`).
+- **Pustaka Terbuka:** Dokumentasi terstruktur agar setiap keputusan berbasis data, bukan firasat.
 
-3. **Pilar III — Menumbuhkan *(Mengalirkan Nilai ke Kehidupan Nyata)***  
-   Teknologi keuangan mencapai maknanya ketika memperkaya kehidupan manusia sehari-hari. Hasil dari mesin algoritmik diarahkan menuju kedaulatan aset digital jangka panjang (**Bitcoin**), sinergi arus kas sektor riil (**perhotelan & properti**), serta perencanaan keuangan keluarga (**Dompet Keluarga**).
+### 2. Ruang Perisai *(Eksekusi Otonom & Proteksi Modal)*
+Lapisan operasional 24/7 yang menerapkan filosofi kesiapan demi kedamaian:
+- **Eksekusi Presisi Latensi Rendah:** Mesin *Expert Advisor* (`MQL5`) di MetaTrader 5 yang bekerja disiplin tanpa terpengaruh psikologi pasar.
+- **Pertahanan Ekuitas Berlapis:** Pembatasan *drawdown* harian, *hard equity stop*, dan ukuran posisi adaptif menyesuaikan volatilitas.
+- **Watchdog & Kendali Jarak Jauh:** Pemantauan status sistem, jembatan notifikasi Telegram, serta *command center* Android.
 
-<details>
-<summary><b>Catatan Prinsip · Mengapa Kesiapan Melahirkan Kehidupan yang Bernilai?</b></summary>
-<br />
-
-- **Ketangguhan tanpa tujuan** hanya menghasilkan perlombaan angka tanpa makna.
-- **Harapan damai tanpa kesiapan** mudah goyah ketika pasar dan ekonomi berubah drastis.
-- **Vidaal** menyatukan keduanya: ketegasan teknologi dan disiplin risiko di bagian dalam, agar di permukaan kehidupan berjalan **bernilai, damai, sejahtera, dan bahagia**.
-
-</details>
-
----
-
-## Ekosistem · Peta Repositori `@vidaal`
-
-Seluruh karya dan inisiatif di bawah ekosistem **Vidaal** terhubung sebagai satu kesatuan dari gerbang informasi, ruang mesin, perisai strategi, hingga kesejahteraan nyata:
-
-### Gerbang Utama & Publikasi
-
-| Repositori / Portal | Peran dalam Ekosistem |
-| :--- | :--- |
-| [**`vidaal.github.io`**](https://github.com/vidaal/vidaal.github.io) · [Kunjungi Web](https://vidaal.github.io) | Gerbang web utama Vidaal, dokumentasi arsitektur, & pustaka materi pembelajaran. |
-| [**`surga.gitlab.io`**](https://surga.gitlab.io) | Portal arsip, catatan pemikiran, & situs pendamping ekosistem. |
-
-### Pilar I · Melahirkan *(Mesin Keuangan, Riset & Otomasi)*
-
-| Repositori | Fokus & Lingkup Karya | Teknologi |
-| :--- | :--- | :---: |
-| [**`menuang`**](https://github.com/vidaal/menuang) | Sistem *Algorithmic Trading* MetaTrader 5 & arsitektur bot integrasi multi-platform. | `MQL5` |
-| [**`tabranij`**](https://github.com/vidaal/tabranij) | **GT 3D** — eksplorasi sistem *trading* kecerdasan super berbasis *Grafik Tabranij*. | `MQL5` |
-| [**`CINDOLAB`**](https://github.com/vidaal/CINDOLAB) | Laboratorium riset strategi kuantitatif, analisis struktur pasar, & eksperimen algoritma. | `Research` |
-| [**`grafiktabranij`**](https://github.com/vidaal/grafiktabranij) | Eksperimen aset digital & pengembangan ekosistem *Grafik Tabranij* (*Token di Jetton*). | `MQL5` |
-| [**`tanyahargabot`**](https://github.com/vidaal/tanyahargabot) | Bot pemantau harga aktual dan faktual `XAUUSD` secara *real-time*. | `MQL5` |
-| [**`blubcabot`**](https://github.com/vidaal/blubcabot) | Eksperimen otomasi transaksi finansial berbasis Python. | `Python` |
-
-### Pilar II · Menjaga *(Kesiapan, Filosofi & Pusat Kendali)*
-
-| Repositori | Fokus & Lingkup Karya | Teknologi |
-| :--- | :--- | :---: |
-| [**`arema`**](https://github.com/vidaal/arema) | Edukasi filosofi dan strategi *trading* dengan pendekatan analogi **Perang Saldo**. | `HTML` |
-| [**`bk`**](https://github.com/vidaal/bk) | Buku pegangan grup investasi dan *trading* menggunakan metode *Grafik Tabranij (GT)*. | `HTML` |
-| [**`surgatrader`**](https://github.com/vidaal/surgatrader) | *Command Center* Android untuk kendali *trading* emas (`XAUUSD`), integrasi MT5, & asisten suara AI. | `Kotlin` |
-
-### Pilar III · Menumbuhkan *(Kedaulatan Aset, Sektor Riil & Keluarga)*
-
-| Repositori | Fokus & Lingkup Karya | Teknologi |
-| :--- | :--- | :---: |
-| [**`beloved`**](https://github.com/vidaal/beloved) | Portofolio *trading* personal, analisis Bitcoin, & etalase aset digital. | `HTML` |
-| [**`gitblob`**](https://github.com/vidaal/gitblob) | Dokumentasi **Peluang Bisnis Bitcoin (PBB)** & kajian ekosistem aset kripto. | `HTML` |
-| [**`hotel`**](https://github.com/vidaal/hotel) | *Hospitality Blueprint* & simulator kelayakan investasi sektor riil (*CAPEX, RevPAR, GOP, BEP*). | `JavaScript` |
-| [**`dompetkeluarga`**](https://github.com/vidaal/dompetkeluarga) | Aplikasi Android *Dompet Keluarga & Roadmap Finansial* untuk ketahanan ekonomi keluarga. | `Kotlin` |
+### 3. Ruang Kesejahteraan *(Kedaulatan Aset, Sektor Riil & Kehidupan Bernilai)*
+Muara dari seluruh kerja teknologi—mengubah efisiensi algoritma menjadi ketahanan hidup jangka panjang:
+- **Kedaulatan Aset Digital:** Riset dan akumulasi terukur pada ekosistem **Bitcoin**.
+- **Sinergi Sektor Riil:** Perencanaan kelayakan investasi properti & *hospitality* (*CAPEX, RevPAR, GOP, BEP*) untuk arus kas nyata.
+- **Ketahanan Keluarga:** Perencanaan finansial keluarga (*Dompet Keluarga*) agar kesejahteraan terasa langsung dalam kehidupan sehari-hari.
 
 ---
 
-## Fondasi Teknis
+## Fondasi Teknologi & Infrastruktur
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>Mesin Eksekusi &amp; Kuantitatif</h4>
-      <ul>
-        <li><b>MQL5 / MetaTrader 5:</b> Expert Advisor kustom, struktur harga institusional, &amp; sistem <i>Grafik Tabranij</i>.</li>
-        <li><b>Python &amp; AI (ONNX):</b> Riset kuantitatif, klasifikasi rezim volatilitas, &amp; uji data historis <i>real-tick</i>.</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <h4>Infrastruktur, Mobile &amp; Aset</h4>
-      <ul>
-        <li><b>Kotlin &amp; Web Stack:</b> Aplikasi Android (<i>Jetpack Compose</i>), portal dokumentasi, &amp; simulator investasi.</li>
-        <li><b>Otomasi &amp; Cloud:</b> Bot komando Telegram, <i>webhook bridge</i>, Cloudflare, PostgreSQL, &amp; ekosistem Bitcoin.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <sub><code>MQL5 / C++</code> · <code>Python</code> · <code>ONNX</code> · <code>Kotlin</code> · <code>JavaScript</code> · <code>Go</code> · <code>PostgreSQL</code> · <code>Cloudflare</code> · <code>Bitcoin</code> · <code>Git</code></sub>
-</div>
+| Komponen Sistem | Teknologi Utama | Peran Strategis |
+| :--- | :--- | :--- |
+| **Mesin Eksekusi** | `MQL5 / MetaTrader 5` | Eksekusi order presisi, implementasi *Grafik Tabranij*, & pengaman ekuitas di pasar *live*. |
+| **Riset & Inteligensi AI** | `Python`, `ONNX` | Pengolahan data historis, klasifikasi rezim pasar, validasi kuantitatif, & otomasi skrip. |
+| **Watchdog & Jembatan** | `Go`, `Telegram Bot` | Layanan pemantau 24/7, *webhook bridge*, dan telemetri notifikasi *real-time*. |
+| **Aplikasi Mobile** | `Kotlin`, `Jetpack Compose` | Pengembangan *Command Center* trading (`surgatrader`) & manajemen keuangan keluarga (`dompetkeluarga`). |
+| **Web & Cloud** | `HTML/CSS/JS`, `Jekyll`, `Cloudflare`, `PostgreSQL` | Portal publikasi, visualisasi interaktif, simulator investasi, & infrastruktur penyimpanan data. |
+| **Kedaulatan Aset** | `Bitcoin` | Instrumen penyimpanan nilai jangka panjang dan fondasi kemandirian finansial. |
 
 ---
 
-## Peta Jalan · Menuju Mesin Keuangan Masa Depan
+## Peta Repositori Ekosistem `@vidaal`
 
-| Tahap | Fokus Utama | Sasaran Strategis | Status |
-| :--- | :--- | :--- | :---: |
-| **I · Benih & Fondasi** | Identitas *Vidaal*, arsitektur inti `MQL5`, & metodologi *Grafik Tabranij* | Standarisasi mesin eksekusi, dokumentasi rapi, & disiplin proteksi modal. | **Aktif** |
-| **II · Perisai & Validasi** | Inteligensi AI (`ONNX`), *regime filter*, & pusat kendali *mobile* | Ketahanan menghadapi berbagai rezim volatilitas pasar secara terukur. | **Berjalan** |
-| **III · Sinergi Ekosistem** | Integrasi mesin algoritmik, aset Bitcoin, sektor riil, & keuangan keluarga | Arus kas produktif yang mengalir stabil ke aset nyata dan ketahanan keluarga. | **Terencana** |
-| **IV · Kesejahteraan Mandiri** | Platform riset & startup mesin keuangan masa depan | Ekosistem finansial berkelanjutan demi kehidupan yang bernilai—damai, sejahtera, dan bahagia. | **Visi** |
-
----
-
-## Aktivitas GitHub
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=vidaal&background=0A0A0B&border=242428&border_radius=12&stroke=1F1F23&ring=D4AF37&fire=E5C76B&currStreakNum=F5F5F4&sideNums=F5F5F4&currStreakLabel=D4AF37&sideLabels=A1A1AA&dates=71717A&disable_animations=true" alt="Aktivitas GitHub Vidaal" />
-</div>
+| Kelompok | Repositori | Fokus & Peran |
+| :--- | :--- | :--- |
+| **Identitas Utama** | [**`vidaal`**](https://github.com/vidaal/vidaal) · [**`vidaal.github.io`**](https://github.com/vidaal/vidaal.github.io) | Profil organisasi **Vidaal** (*Kehidupan yang Bernilai*) dan portal web utama beserta arsitektur sistem. |
+| **Mesin & Riset** | [**`menuang`**](https://github.com/vidaal/menuang) · [**`tabranij`**](https://github.com/vidaal/tabranij) · [**`CINDOLAB`**](https://github.com/vidaal/CINDOLAB) · [**`grafiktabranij`**](https://github.com/vidaal/grafiktabranij) | Sistem *algorithmic trading* MQL5, *GT 3D*, laboratorium riset kuantitatif, & ekosistem *Grafik Tabranij*. |
+| **Otomasi Bot** | [**`tanyahargabot`**](https://github.com/vidaal/tanyahargabot) · [**`blubcabot`**](https://github.com/vidaal/blubcabot) | Pemantau harga aktual `XAUUSD` *real-time* dan eksperimen otomasi transaksi finansial Python. |
+| **Filosofi & Kendali** | [**`arema`**](https://github.com/vidaal/arema) · [**`bk`**](https://github.com/vidaal/bk) · [**`surgatrader`**](https://github.com/vidaal/surgatrader) | Edukasi analogi *Perang Saldo*, buku pegangan metode GT, dan *Command Center* Android `XAUUSD`. |
+| **Aset, Riil & Keluarga** | [**`beloved`**](https://github.com/vidaal/beloved) · [**`gitblob`**](https://github.com/vidaal/gitblob) · [**`hotel`**](https://github.com/vidaal/hotel) · [**`dompetkeluarga`**](https://github.com/vidaal/dompetkeluarga) | Portofolio & analisis Bitcoin (PBB), *Hospitality Blueprint*, serta aplikasi *Dompet Keluarga*. |
 
 ---
 
-## Terhubung & Kolaborasi
-
-Terbuka untuk diskusi, kolaborasi riset, dan pengembangan bersama di bidang:
-
-- **Algorithmic Trading & Rekayasa MQL5** — *Expert Advisor, Grafik Tabranij, Risk Architecture*
-- **Riset Kuantitatif & Integrasi AI** — *Python, ONNX, Klasifikasi Rezim Pasar*
-- **Aplikasi Finansial & Otomasi** — *Kotlin / Android, Bot Telegram, Integrasi Cloud*
-- **Kedaulatan Aset & Investasi Sektor Riil** — *Bitcoin, Simulator Kelayakan, Ketahanan Keluarga*
+## Kanal Resmi & Kolaborasi
 
 <p align="center">
   <a href="https://vidaal.github.io"><b>vidaal.github.io</b></a> &nbsp;·&nbsp;
@@ -185,5 +127,5 @@ Terbuka untuk diskusi, kolaborasi riset, dan pengembangan bersama di bidang:
 <br />
 
 <div align="center">
-  <img src="./assets/vidaal-footer.svg" alt="Vidaal — Bersiap dalam ketangguhan, berkarya dalam kedamaian, tumbuh dalam kehidupan yang bernilai." width="100%" />
+  <img src="./assets/vidaal-footer.svg" alt="Vidaal — Membangun sistem yang tangguh demi kehidupan yang bernilai—damai, sejahtera, dan bahagia." width="100%" />
 </div>

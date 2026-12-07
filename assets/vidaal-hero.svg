@@ -1,14 +1,18 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Vidaal — Kehidupan yang Bernilai · Startup Mesin Keuangan Masa Depan">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Vidaal — Kehidupan yang Bernilai · Startup Mesin Keuangan Masa Depan">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="55%" stop-color="#0F0F12"/>
-      <stop offset="100%" stop-color="#0B0B0D"/>
+      <stop offset="0%" stop-color="#07161b"/>
+      <stop offset="55%" stop-color="#061419"/>
+      <stop offset="100%" stop-color="#030b0e"/>
     </linearGradient>
+    <radialGradient id="tealAura" cx="18%" cy="0%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#040d10" stop-opacity="0"/>
+    </radialGradient>
     <radialGradient id="warmAura" cx="82.5%" cy="47%" r="36%">
       <stop offset="0%" stop-color="#E5C76B" stop-opacity="0.22"/>
       <stop offset="48%" stop-color="#D4AF37" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#07161b" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FAFAFA"/>
@@ -22,7 +26,7 @@
     </linearGradient>
     <linearGradient id="goldTopAccent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#E5C76B" stop-opacity="0.85"/>
+      <stop offset="28%" stop-color="#E5C76B" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ringGold" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -46,50 +50,51 @@
 
   <g clip-path="url(#frameClip)">
     <rect x="0" y="0" width="1200" height="340" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#tealAura)"/>
     <rect x="0" y="0" width="1200" height="340" fill="url(#warmAura)"/>
 
-    <line x1="790" y1="36" x2="790" y2="304" stroke="#27272A" stroke-width="1" stroke-opacity="0.45"/>
-    <line x1="88" y1="268" x2="730" y2="268" stroke="#27272A" stroke-width="1" stroke-opacity="0.5"/>
+    <line x1="790" y1="36" x2="790" y2="304" stroke="#163740" stroke-width="1" stroke-opacity="0.45"/>
+    <line x1="88" y1="268" x2="730" y2="268" stroke="#163740" stroke-width="1" stroke-opacity="0.5"/>
     <path d="M 28 24 L 28 40 M 20 32 L 36 32" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.35"/>
     <path d="M 1172 300 L 1172 316 M 1164 308 L 1180 308" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.35"/>
-    <rect x="56" y="1" width="320" height="1.5" fill="url(#goldTopAccent)"/>
+    <rect x="56" y="1" width="340" height="1.5" fill="url(#goldTopAccent)"/>
 
     <circle cx="92" cy="78" r="3" fill="#D4AF37"/>
     <text x="106" y="82" class="sans" font-size="11.5" font-weight="600" letter-spacing="3.5" fill="#D4AF37">
-      KEHIDUPAN YANG BERNILAI  ·  MESIN KEUANGAN MASA DEPAN
+      PROFIL RESMI  ·  ARSITEKTUR &amp; EKOSISTEM
     </text>
 
-    <text x="86" y="156" class="serif" font-size="68" font-weight="400" letter-spacing="13" fill="url(#titleGrad)">
+    <text x="86" y="156" class="serif" font-size="66" font-weight="400" letter-spacing="13" fill="url(#titleGrad)">
       VIDAAL
     </text>
 
-    <rect x="88" y="176" width="176" height="1.5" fill="url(#goldLine)"/>
+    <rect x="88" y="176" width="184" height="1.5" fill="url(#goldLine)"/>
 
     <text x="88" y="213" class="sans" font-size="16" font-weight="500" fill="#EAEAEF" letter-spacing="0.2">
-      Persiapan perang adalah agar tetap damai atau mencari kemenangan.
+      Kehidupan yang Bernilai · Startup Mesin Keuangan Masa Depan.
     </text>
     <text x="88" y="240" class="sans" font-size="14" font-weight="400" fill="#9E9EA8" letter-spacing="0.2">
-      Melahirkan dan menjaga nilai agar kehidupan terus damai, sejahtera, dan bahagia.
+      Melahirkan, menjaga, dan menumbuhkan nilai untuk hidup damai, sejahtera, dan bahagia.
     </text>
 
-    <text x="88" y="297" class="sans" font-size="11" font-weight="600" letter-spacing="2.8" fill="#8A8A94">
-      MELAHIRKAN
+    <text x="88" y="297" class="mono" font-size="11" letter-spacing="2.2" fill="#D4AF37">
+      GITHUB.COM/VIDAAL
     </text>
-    <circle cx="204" cy="293" r="2" fill="#D4AF37"/>
-    <text x="220" y="297" class="sans" font-size="11" font-weight="600" letter-spacing="2.8" fill="#8A8A94">
-      MENJAGA
-    </text>
-    <circle cx="310" cy="293" r="2" fill="#D4AF37"/>
-    <text x="326" y="297" class="sans" font-size="11" font-weight="600" letter-spacing="2.8" fill="#8A8A94">
-      MENUMBUHKAN
+    <circle cx="248" cy="293" r="2" fill="#52525B"/>
+    <text x="262" y="297" class="sans" font-size="11" font-weight="600" letter-spacing="2.4" fill="#8A8A94">
+      FOUNDRY  ·  PERISAI  ·  KESEJAHTERAAN
     </text>
 
     <g transform="translate(992, 158)">
-      <circle cx="0" cy="0" r="112" fill="none" stroke="#2D2A23" stroke-width="1" stroke-dasharray="2 6"/>
-      <line x1="0" y1="-120" x2="0" y2="-107" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.7"/>
-      <line x1="0" y1="107" x2="0" y2="120" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.7"/>
-      <line x1="-120" y1="0" x2="-107" y2="0" stroke="#52525B" stroke-width="1"/>
-      <line x1="107" y1="0" x2="120" y2="0" stroke="#52525B" stroke-width="1"/>
+      <circle cx="0" cy="0" r="113" fill="none" stroke="#2D2A23" stroke-width="1" stroke-dasharray="2 6"/>
+      <line x1="0" y1="-121" x2="0" y2="-107" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.7"/>
+      <line x1="0" y1="107" x2="0" y2="121" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.7"/>
+      <line x1="-121" y1="0" x2="-107" y2="0" stroke="#52525B" stroke-width="1"/>
+      <line x1="107" y1="0" x2="121" y2="0" stroke="#52525B" stroke-width="1"/>
+
+      <circle cx="0" cy="-113" r="3" fill="#E5C76B"/>
+      <circle cx="98" cy="56.5" r="3" fill="#D4AF37"/>
+      <circle cx="-98" cy="56.5" r="3" fill="#D4AF37"/>
 
       <circle cx="0" cy="0" r="95" fill="#FAF6EE"/>
       <g clip-path="url(#emblemCircle)">
@@ -100,9 +105,10 @@
     </g>
 
     <text x="992" y="302" text-anchor="middle" class="mono" font-size="10" letter-spacing="2.6" fill="#71717A">
-      EST. 2026  ·  INDONESIA
+      ARSITEKTUR  ·  24/7 OTONOM
     </text>
   </g>
 
-  <rect x="1" y="1" width="1198" height="338" rx="16" fill="none" stroke="#242428" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="none" stroke="#183d47" stroke-width="1.2"/>
 </svg>
+
